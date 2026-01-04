@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 21,
+	"VersionName": "34241684e",
+	"FriendlyName": "Property History",
+	"Description": "See property change history inline",
+	"Category": "Editor",
+	"CreatedBy": "Victor Careil",
+	"CreatedByURL": "https://victorcareil.com",
+	"DocsURL": "",
+	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/0edd8744-2384-4009-b997-e1ec7795a316",
+	"SupportURL": "https://discord.victorcareil.com",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "PropertyHistory",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Linux",
+				"Mac"
+			]
+		}
+	]
+}
